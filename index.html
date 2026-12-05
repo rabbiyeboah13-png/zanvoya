@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Descubre Ghana, Senegal y Tanzania con ZANVOYA. Explora destinos, guarda tus favoritos y prepara tu ruta por África.">
+<meta name="theme-color" content="#172720">
+<title>ZANVOYA — Guías de viaje por África</title>
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top"><div class="wrap bar">
+<a class="brand" href="#" aria-label="Zanvoya, inicio">ZANVOYA<span>.</span></a>
+<nav aria-label="Principal"><a href="#destinos">Destinos</a><a href="#mi-viaje">Mi viaje</a></nav>
+</div></header>
+<main id="contenido">
+<section class="hero"><div class="wrap hero-grid">
+<div><p class="eyebrow">Guías de viaje por África</p><h1>África, <em>a tu ritmo.</em></h1>
+<p class="intro">De la costa atlántica a la sabana. Descubre destinos, elige tus favoritos y empieza a trazar tu viaje.</p>
+<a class="button gold" href="#destinos">Explorar destinos <span aria-hidden="true">↗</span></a></div>
+<div class="hero-visual"><img src="Logo%20de%20lujo%20Zanvoya_%20%C3%81frica%20al%20atardecer.png" alt="Logotipo original de ZANVOYA"></div>
+</div></section>
+<section class="wrap explore" id="destinos" aria-labelledby="destinos-title">
+<p class="eyebrow">Dónde ir</p><h2 id="destinos-title">Encuentra tu próximo destino</h2>
+<div class="filters" hidden><label>Buscar destino <input id="search" type="search" placeholder="País o lugar"></label>
+<label>Tipo de viaje <select id="category"><option value="">Todos</option><option>Cultura</option><option>Costa</option><option>Naturaleza</option></select></label></div>
+<p id="results" class="status" role="status"></p>
+<div class="cards">
+<article class="card" data-id="ghana" data-category="Cultura">
+<div class="landscape ghana"><span>África occidental</span></div>
+<div class="card-body"><p class="eyebrow">Cultura</p><h3>Ghana</h3><p>De Accra a la costa atlántica.</p>
+<details><summary>Ver ideas de ruta</summary><p>Empieza en Accra, reserva tiempo para conocer Cape Coast y visita Elmina para acercarte a la historia de la costa.</p><ul><li>Accra</li><li>Cape Coast</li><li>Elmina</li></ul><a href="https://whc.unesco.org/en/statesparties/gh/">Patrimonio de Ghana · UNESCO</a></details>
+<button class="save" type="button" aria-pressed="false" aria-label="Guardar Ghana" hidden>Guardar</button>
+</div></article>
+<article class="card" data-id="senegal" data-category="Costa">
+<div class="landscape senegal"><span>África occidental</span></div>
+<div class="card-body"><p class="eyebrow">Costa</p><h3>Senegal</h3><p>Dakar, Gorée y el delta del Saloum.</p>
+<details><summary>Ver ideas de ruta</summary><p>Dedica tiempo a Dakar, explora la memoria histórica de Gorée y continúa hacia los paisajes de agua y manglares del Saloum.</p><ul><li>Dakar</li><li>Isla de Gorée</li><li>Delta del Saloum</li></ul><a href="https://whc.unesco.org/en/statesparties/sn/">Patrimonio de Senegal · UNESCO</a></details>
+<button class="save" type="button" aria-pressed="false" aria-label="Guardar Senegal" hidden>Guardar</button>
+</div></article>
+<article class="card" data-id="tanzania" data-category="Naturaleza">
+<div class="landscape tanzania"><span>África oriental</span></div>
+<div class="card-body"><p class="eyebrow">Naturaleza</p><h3>Tanzania</h3><p>De la sabana al océano Índico.</p>
+<details><summary>Ver ideas de ruta</summary><p>Combina el paisaje abierto del Serengeti con un paseo por las calles históricas de Stone Town, en Zanzíbar.</p><ul><li>Serengeti</li><li>Stone Town</li><li>Zanzíbar</li></ul><a href="https://whc.unesco.org/en/statesparties/tz/">Patrimonio de Tanzania · UNESCO</a></details>
+<button class="save" type="button" aria-pressed="false" aria-label="Guardar Tanzania" hidden>Guardar</button>
+</div></article>
+</div></section>
+<section class="planner" id="mi-viaje"><div class="wrap planner-grid"><div><p class="eyebrow">Mi viaje</p><h2>Tu ruta empieza aquí</h2><p>Guarda destinos para volver a ellos en este navegador.</p><noscript><p>Activa JavaScript para guardar destinos.</p></noscript></div>
+<div class="saved-panel"><h3>Destinos guardados</h3><p id="empty">Todavía no tienes destinos guardados.</p><ul id="saved"></ul><p class="status" id="save-status" role="status"></p></div></div></section>
+</main>
+<footer><div class="wrap bar"><a class="brand" href="#" aria-label="Zanvoya, volver al inicio">ZANVOYA<span>.</span></a><p>Guías de viaje por África</p></div></footer>
+</body></html>
